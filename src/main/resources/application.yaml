@@ -1,0 +1,17 @@
+server:
+    port: ${PORT}
+
+spring:
+    application:
+        name: "taskmanager"
+
+    datasource:
+        url: ${DB_URL}
+        username: ${DB_USERNAME}
+        password: ${DB_PASSWORD}
+    
+    jpa:
+        hibernate:
+            dialect: org.hibernate.dialect.MySQL8Dialect
+            ddl-auto: update
+        show-sql: true
